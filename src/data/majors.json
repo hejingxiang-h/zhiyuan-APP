@@ -1,0 +1,22 @@
+{
+  "categories": [
+    { "id": "engineering", "name": "工学" },
+    { "id": "science", "name": "理学" },
+    { "id": "medicine", "name": "医学" },
+    { "id": "business", "name": "经管" }
+  ],
+  "majors": [
+    { "id": "cs", "name": "计算机科学与技术", "categoryId": "engineering" },
+    { "id": "se", "name": "软件工程", "categoryId": "engineering" },
+    { "id": "ai", "name": "人工智能", "categoryId": "engineering" },
+    { "id": "ds", "name": "数据科学与大数据", "categoryId": "engineering" },
+    { "id": "ee", "name": "电子信息工程", "categoryId": "engineering" },
+    { "id": "ce", "name": "通信工程", "categoryId": "engineering" },
+    { "id": "me", "name": "机械工程", "categoryId": "engineering" },
+    { "id": "math", "name": "数学与应用数学", "categoryId": "science" },
+    { "id": "physics", "name": "物理学", "categoryId": "science" },
+    { "id": "clinical", "name": "临床医学", "categoryId": "medicine" },
+    { "id": "finance", "name": "金融学", "categoryId": "business" },
+    { "id": "accounting", "name": "会计学", "categoryId": "business" }
+  ]
+}

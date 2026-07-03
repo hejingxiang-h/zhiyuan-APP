@@ -1,0 +1,348 @@
+:root {
+  /* ===== 品牌色 ===== */
+  --color-primary: #014DB2;
+  --color-primary-light: #EBF0FF;
+  --color-primary-soft: #F0F5FF;
+
+  /* ===== 语义色 ===== */
+  --color-success: #10B981;
+  --color-success-light: #F0FDF4;
+  --color-warning: #F59E0B;
+  --color-warning-light: #FFF7ED;
+  --color-danger: #EF4444;
+  --color-danger-light: #FEF2F2;
+
+  /* ===== 中性色 ===== */
+  --color-bg: #F9F9F9;
+  --color-white: #FFFFFF;
+  --color-text-primary: #0A1628;
+  --color-text-secondary: #6B7280;
+  --color-text-tertiary: #9CA3AF;
+  --color-border: #EAEAEA;
+  --color-border-light: #F0F0F0;
+  --color-fill: #F3F4F6;
+
+  /* ===== 字体 ===== */
+  --font-family-primary: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  /* ===== 字号 ===== */
+  --font-size-xs: 10px;
+  --font-size-sm: 12px;
+  --font-size-base: 14px;
+  --font-size-md: 15px;
+  --font-size-lg: 17px;
+  --font-size-xl: 20px;
+  --font-size-2xl: 22px;
+  --font-size-3xl: 28px;
+  --font-size-4xl: 36px;
+  --font-size-5xl: 40px;
+
+  /* ===== 圆角 ===== */
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 10px;
+  --radius-xl: 12px;
+  --radius-2xl: 14px;
+  --radius-3xl: 16px;
+  --radius-full: 9999px;
+
+  /* ===== 阴影 ===== */
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.04);
+  --shadow-md: 0 2px 8px rgba(0, 0, 0, 0.06);
+  --shadow-lg: 0 4px 12px rgba(1, 77, 178, 0.08);
+  --shadow-btn: 0 4px 12px rgba(1, 77, 178, 0.25);
+
+  /* ===== 间距 ===== */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 20px;
+  --space-6: 24px;
+  --space-8: 32px;
+}
+
+/* ===== 全局重置 ===== */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html, body {
+  height: 100%;
+  font-family: var(--font-family-primary);
+  font-size: var(--font-size-base);
+  color: var(--color-text-primary);
+  background: var(--color-bg);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+#app {
+  height: 100%;
+  max-width: 375px;
+  margin: 0 auto;
+  background: var(--color-bg);
+  position: relative;
+  overflow-x: hidden;
+}
+
+/* ===== 工具类 ===== */
+.flex-center {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.text-primary { color: var(--color-text-primary); }
+.text-secondary { color: var(--color-text-secondary); }
+.text-tertiary { color: var(--color-text-tertiary); }
+.text-primary-brand { color: var(--color-primary); }
+.text-success { color: var(--color-success); }
+.text-warning { color: var(--color-warning); }
+.text-danger { color: var(--color-danger); }
+
+/* =============================================
+   🎬 微交互动效库 — 按钮点击动态特效
+   ============================================= */
+
+/* ----- 基础按钮按压 -----
+   所有原生 button 默认获得按压反馈 */
+button {
+  transition: transform 0.15s cubic-bezier(0.2, 0.9, 0.4, 1),
+              box-shadow 0.15s ease,
+              filter 0.15s ease;
+  -webkit-tap-highlight-color: transparent;
+  user-select: none;
+}
+
+button:active {
+  transform: scale(0.96);
+  filter: brightness(0.92);
+}
+
+/* ----- 主按钮增强按压 (.btn-primary) ----- */
+.btn-primary:active {
+  transform: scale(0.95);
+  box-shadow: 0 1px 4px rgba(1, 77, 178, 0.15);
+}
+
+/* ----- AI 按钮按压 ----- */
+.btn-ai:active {
+  transform: scale(0.96);
+  opacity: 0.85;
+}
+
+/* ----- 二级按钮按压 ----- */
+.btn-secondary:active,
+.btn-back:active {
+  transform: scale(0.97);
+  background: var(--color-fill);
+}
+
+/* ----- 确认/修正按钮按压 ----- */
+.btn-confirm:active,
+.btn-fix:active {
+  transform: scale(0.95);
+  box-shadow: 0 1px 6px rgba(0, 0, 0, 0.1);
+}
+
+/* ----- 重试按钮按压 ----- */
+.btn-retry:active {
+  transform: scale(0.94);
+}
+
+/* ----- 导出按钮按压 ----- */
+.btn-export:active {
+  transform: scale(0.94);
+  opacity: 0.8;
+}
+
+/* ----- 退出登录按钮按压 ----- */
+.logout-btn:active {
+  transform: scale(0.96);
+  opacity: 0.7;
+}
+
+/* ----- 上一步/下一步按钮按压 ----- */
+.btn-prev:active,
+.btn-next:active {
+  transform: scale(0.95);
+}
+
+.btn-next:active {
+  box-shadow: 0 2px 8px rgba(1, 77, 178, 0.3);
+}
+
+/* ===== Pill 标签切换动效 =====
+   适用于：选科类型、省份选择、专业分类、冲稳保分档 */
+.pill,
+.sub-pill,
+.cat-btn,
+.tier-tab,
+.province-item {
+  transition: all 0.2s cubic-bezier(0.2, 0.9, 0.4, 1);
+  -webkit-tap-highlight-color: transparent;
+}
+
+.pill:active,
+.sub-pill:active,
+.cat-btn:active,
+.tier-tab:active,
+.province-item:active {
+  transform: scale(0.93);
+}
+
+/* Pill 选中瞬间弹跳 */
+.pill--active {
+  animation: pill-pop 0.3s cubic-bezier(0.2, 0.9, 0.4, 1.3);
+}
+
+.sub-pill--active,
+.cat-btn--active,
+.tier-tab--active,
+.province-item--active {
+  animation: pill-pop 0.28s cubic-bezier(0.2, 0.9, 0.4, 1.2);
+}
+
+@keyframes pill-pop {
+  0%   { transform: scale(0.88); }
+  50%  { transform: scale(1.04); }
+  100% { transform: scale(1); }
+}
+
+/* ===== 悬浮抬升 — 卡片/列表项 ===== */
+.scheme-item,
+.export-item {
+  transition: transform 0.18s cubic-bezier(0.2, 0.9, 0.4, 1),
+              box-shadow 0.18s ease;
+  cursor: pointer;
+}
+
+.scheme-item:active,
+.export-item:active {
+  transform: scale(0.98);
+  box-shadow: var(--shadow-sm);
+}
+
+/* ===== 菜单项按压 ===== */
+.menu-item {
+  transition: background 0.15s ease, transform 0.15s cubic-bezier(0.2, 0.9, 0.4, 1);
+  -webkit-tap-highlight-color: transparent;
+}
+
+.menu-item:active {
+  transform: scale(0.98);
+  background: var(--color-primary-soft);
+}
+
+/* ===== 涟漪容器 ===== */
+.ripple-container {
+  position: relative;
+  overflow: hidden;
+}
+
+.ripple-effect {
+  position: absolute;
+  border-radius: 50%;
+  background: rgba(1, 77, 178, 0.15);
+  transform: scale(0);
+  animation: ripple-expand 0.6s ease-out forwards;
+  pointer-events: none;
+}
+
+.ripple-effect--light {
+  background: rgba(255, 255, 255, 0.4);
+}
+
+@keyframes ripple-expand {
+  to {
+    transform: scale(4);
+    opacity: 0;
+  }
+}
+
+/* ===== 页面过渡动画 (router-view) ===== */
+.page-enter-active {
+  animation: page-in 0.28s cubic-bezier(0.2, 0.9, 0.4, 1);
+}
+
+.page-leave-active {
+  animation: page-out 0.2s cubic-bezier(0.4, 0, 0.6, 1);
+}
+
+@keyframes page-in {
+  0%   { opacity: 0; transform: translateX(16px); }
+  100% { opacity: 1; transform: translateX(0); }
+}
+
+@keyframes page-out {
+  0%   { opacity: 1; transform: translateX(0); }
+  100% { opacity: 0; transform: translateX(-12px); }
+}
+
+/* ===== 页面返回按钮点击反馈 ===== */
+.page__back {
+  transition: opacity 0.15s ease, transform 0.15s cubic-bezier(0.2, 0.9, 0.4, 1);
+  -webkit-tap-highlight-color: transparent;
+}
+
+.page__back:active {
+  opacity: 0.6;
+  transform: scale(0.93);
+}
+
+/* ===== 跳过文字按钮 ===== */
+.page__skip {
+  transition: opacity 0.15s ease;
+}
+
+.page__skip:active {
+  opacity: 0.5;
+}
+
+/* ===== 表单行点击（省份选择入口） ===== */
+.form-row--clickable {
+  transition: background 0.15s ease;
+}
+
+.form-row--clickable:active {
+  background: var(--color-primary-soft);
+}
+
+/* ===== 专业选择项弹跳 ===== */
+.major-item {
+  transition: all 0.2s cubic-bezier(0.2, 0.9, 0.4, 1);
+}
+
+.major-item--selected {
+  animation: pill-pop 0.3s cubic-bezier(0.2, 0.9, 0.4, 1.2);
+}
+
+.major-item:active {
+  transform: scale(0.96);
+}
+
+/* ===== 无障碍：尊重用户 reduced-motion 偏好 ===== */
+@media (prefers-reduced-motion: reduce) {
+  button,
+  .pill, .sub-pill, .cat-btn, .tier-tab, .province-item,
+  .scheme-item, .export-item, .menu-item,
+  .page__back, .major-item,
+  .pill--active, .sub-pill--active, .cat-btn--active,
+  .tier-tab--active, .province-item--active, .major-item--selected {
+    animation: none !important;
+    transition: none !important;
+  }
+
+  .page-enter-active,
+  .page-leave-active {
+    animation: none !important;
+  }
+
+  .ripple-effect {
+    animation: none !important;
+    display: none;
+  }
+}

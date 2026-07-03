@@ -1,0 +1,5 @@
+[
+  { "name": "中山大学", "probability": 38, "tier": "chong" },
+  { "name": "华南理工", "probability": 62, "tier": "wen" },
+  { "name": "暨南大学", "probability": 85, "tier": "bao" }
+]

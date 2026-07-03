@@ -1,0 +1,73 @@
+{
+  "overview": {
+    "scoreUtilization": 92,
+    "totalCount": 96,
+    "chongCount": 20,
+    "wenCount": 48,
+    "baoCount": 28
+  },
+  "schemes": [
+    {
+      "id": "1",
+      "schoolName": "中山大学",
+      "majorName": "计算机科学与技术",
+      "probability": 38,
+      "tier": "chong",
+      "reasons": [
+        { "text": "就业率 92%", "type": "danger" },
+        { "text": "学科 A+ 评级", "type": "info" }
+      ]
+    },
+    {
+      "id": "2",
+      "schoolName": "华南理工大学",
+      "majorName": "软件工程",
+      "probability": 45,
+      "tier": "chong",
+      "reasons": [
+        { "text": "考研率 35%", "type": "warning" }
+      ]
+    },
+    {
+      "id": "3",
+      "schoolName": "暨南大学",
+      "majorName": "数据科学与大数据技术",
+      "probability": 82,
+      "tier": "bao",
+      "reasons": [
+        { "text": "录取高分", "type": "success" }
+      ]
+    },
+    {
+      "id": "4",
+      "schoolName": "深圳大学",
+      "majorName": "人工智能",
+      "probability": 68,
+      "tier": "wen",
+      "reasons": [
+        { "text": "就业率高", "type": "success" },
+        { "text": "深圳区位", "type": "info" }
+      ]
+    },
+    {
+      "id": "5",
+      "schoolName": "武汉大学",
+      "majorName": "电子信息工程",
+      "probability": 42,
+      "tier": "chong",
+      "reasons": [
+        { "text": "985院校", "type": "danger" }
+      ]
+    },
+    {
+      "id": "6",
+      "schoolName": "厦门大学",
+      "majorName": "通信工程",
+      "probability": 72,
+      "tier": "wen",
+      "reasons": [
+        { "text": "沿海区位", "type": "info" }
+      ]
+    }
+  ]
+}
